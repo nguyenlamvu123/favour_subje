@@ -1,0 +1,22 @@
+site: https://github.com/Pavelevich/llm-checker?tab=readme-ov-file
+
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+\. "$HOME/.nvm/nvm.sh"
+nvm install 24
+node -v # Should print "v24.13.1".
+npm -v # Should print "11.8.0".
+npm install -g llm-checker
+
+curl -fsSL https://ollama.com/install.sh | sh
+npm install sql.js
+npm install -g llm-checker
+
+llm-checker hw-detect
+llm-checker recommend --category coding
+
+ollama pull qwen2.5:latest
+
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+

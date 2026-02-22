@@ -1,0 +1,82 @@
+llm-checker | Hardware Detection
+------------------------------------------
+
+=== Hardware Detection ===
+
+Summary:
+  Intel(R) Core(TM) i3-10105 CPU @ 3.70GHz (8GB RAM, CPU-only)
+  Tier: ULTRA LOW
+  Max model size: 3GB
+  Best backend: cpu
+
+CPU:
+  Intel(R) Core(TM) i3-10105 CPU @ 3.70GHz
+  Cores: 8 (4 physical)
+  SIMD: AVX2
+  [OK] AVX2
+
+INTEL:
+
+Fingerprint: cpu-intel-core-i3-10105-3.70ghz-8c-avx2
+
+
+llm-checker | Recommendations
+---------------------------------------
+
+ SYSTEM INFORMATION 
+╭──────────────────────────────────────────────────
+│ CPU: Core™ i3-10105 (8 cores, 3.7GHz)
+│ Architecture: x64
+│ RAM: 8GB
+│ GPU: CometLake-S GT2 [UHD Graphics 630]
+│ VRAM: 1GB (Integrated)
+│ Hardware Tier: MEDIUM
+╰
+
+ INTELLIGENT RECOMMENDATIONS BY CATEGORY 
+╭─────────────────────────────────────────────────────────────────
+│ Hardware Tier: MEDIUM | Models Analyzed: 213
+│ Optimization: BALANCED
+│
+│ BEST OVERALL: qwen2.5:latest
+│    Command: ollama pull qwen2.5:latest
+│    Score: 77/100 | Category: reading
+│    Quantization: Q4_K_M
+│
+│ Coding (Coding):
+│    qwen2.5-coder:0.5b (0.5B)
+│    Score: 71/100 | Pulls: 0
+│    Quantization: Q4_K_M
+│    Command: ollama pull qwen2.5-coder:0.5b
+│
+│ Reasoning (Reasoning):
+│    granite4:350m (0.35B)
+│    Score: 62/100 | Pulls: 0
+│    Quantization: Q3_K
+│    Command: ollama pull granite4:350m
+│
+│ Creative (Creative):
+│    qwen3:latest (0.6B)
+│    Score: 75/100 | Pulls: 0
+│    Quantization: Q4_K_M
+│    Command: ollama pull qwen3:latest
+│
+│ Talking (Chat):
+│    qwen3:latest (0.6B)
+│    Score: 75/100 | Pulls: 0
+│    Quantization: Q4_K_M
+│    Command: ollama pull qwen3:latest
+│
+│ Reading (Reading):
+│    qwen2.5:latest (0.5B)
+│    Score: 77/100 | Pulls: 0
+│    Quantization: Q4_K_M
+│    Command: ollama pull qwen2.5:latest
+│
+│ General (General):
+│    qwen3:latest (0.6B)
+│    Score: 77/100 | Pulls: 0
+│    Quantization: Q4_K_M
+│    Command: ollama pull qwen3:latest
+│
+╰

@@ -1,0 +1,9 @@
+langchain
+langchain-ollama
+chromadb
+pypdf
+sentence-transformers
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langchain-classic
