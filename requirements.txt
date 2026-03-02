@@ -7,3 +7,5 @@ langchain-community
 langchain-chroma
 langchain-text-splitters
 langchain-classic
+faster-whisper
+moviepy
