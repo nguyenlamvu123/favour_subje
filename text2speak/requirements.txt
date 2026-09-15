@@ -1,0 +1,5 @@
+edge-tts==7.2.6
+sanotts
+sounddevice
+pydub
+soundfile
